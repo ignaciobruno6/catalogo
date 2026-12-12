@@ -30,7 +30,7 @@ window.CATALOGO = [
   {
     id: "akai-midimix",
     nombre: "Akai MIDImix",
-    precio: 200000,
+    precio: 190000,
     portada: "assets/akai/IMG_8406.jpg",
     descripcion: "Controlador USB con 24 potenciómetros asignables, 9 faders, botones Mute, Solo y Rec Arm, y selección de bancos de canales. Compatible con software de producción musical, iluminación y visuales en tiempo real mediante MIDI.",
     fotos: [
@@ -55,7 +55,7 @@ window.CATALOGO = [
   },
   {
     id: "estacion-yihua",
-    nombre: "Estación Yihua 878D",
+    nombre: "Estación de soldadura Yihua 878D+",
     precio: 90000,
     portada: "assets/estacion/IMG_8399.jpg",
     descripcion: "Estación de soldadura y desoldadura 2 en 1 con pistola de aire caliente, soldador de punta, display digital LED, regulación de temperatura y caudal de aire. Indicada para reparación de placas electrónicas y componentes SMD. Incluye accesorios de soldadura.",
