@@ -82,5 +82,18 @@ window.CATALOGO = [
       "assets/tester/IMG_8409.jpg",
       "assets/tester/IMG_8410.jpg"
     ]
+  },
+  {
+    id: "tv-tepsonic",
+    nombre: "TV vintage Tepsonic 14” – Blanco y negro",
+    precio: 80000,
+    portada: "assets/tele/tepsonic-1.jfif",
+    descripcion: "Televisor antiguo de tubo CRT, carcasa roja, parlantes laterales y sintonizadores analógicos VHF/UHF. Controles manuales y alimentación de 220 V.\n\nIdeal para coleccionistas, decoración retro, escenografía, instalaciones artísticas y experimentación audiovisual.\n\nPresenta marcas propias del paso del tiempo.",
+    fotos: [
+      "assets/tele/tepsonic-1.jfif",
+      "assets/tele/tepsonic-2.jfif",
+      "assets/tele/tepsonic-3.jfif",
+      "assets/tele/tepsonic-4.jfif"
+    ]
   }
 ];

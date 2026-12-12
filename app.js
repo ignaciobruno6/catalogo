@@ -35,11 +35,22 @@ function renderProducts() {
     name.className = "product-name";
     name.textContent = product.nombre;
 
+    const details = document.createElement("div");
+    details.className = "product-details";
+    details.append(name);
+
+    if (product.descripcion) {
+      const description = document.createElement("p");
+      description.className = "product-description";
+      description.textContent = product.descripcion;
+      details.append(description);
+    }
+
     const price = document.createElement("p");
     price.className = "product-price";
     price.textContent = peso.format(product.precio);
 
-    row.append(photoButton, name, price);
+    row.append(photoButton, details, price);
     return row;
   });
 
