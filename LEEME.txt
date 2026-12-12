@@ -1,0 +1,15 @@
+CATALOGO DE OBJETOS EN USO
+
+Vista previa
+1. Abrir index.html en un navegador.
+2. Para obtener una URL publica, iniciar sesion en https://app.netlify.com/drop y arrastrar la carpeta sitio/ completa. Netlify genera una direccion para compartir; la vista previa local solo funciona en tu computadora.
+3. Si se usa GitHub Pages u otro hosting, publicar esta carpeta sitio/ como sitio estatico.
+
+Agregar un producto
+1. Crear una carpeta para sus fotos dentro de assets/ (por ejemplo, assets/camara/).
+2. Copiar ahi las fotos que se quieran publicar.
+3. Abrir catalogo.js y agregar un objeto al arreglo window.CATALOGO con id unico, nombre, precio en pesos, portada y lista de fotos.
+4. Usar rutas relativas a esta carpeta, por ejemplo: assets/camara/frente.jpg.
+5. Volver a abrir index.html para comprobar la foto, el nombre y el precio.
+
+Los precios se guardan como numeros enteros en pesos argentinos.

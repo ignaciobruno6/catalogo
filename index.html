@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Lista de productos con fotos y precios.">
+    <title>Productos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="catalogo.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Productos</h1>
+      <div class="product-list" id="product-list" aria-label="Productos disponibles"></div>
+    </main>
+
+    <dialog class="gallery-dialog" id="gallery-dialog" aria-label="Fotos del producto">
+      <div class="gallery-top">
+        <p id="gallery-title"></p>
+        <button class="close-button" id="close-gallery" type="button" aria-label="Cerrar fotos">×</button>
+      </div>
+      <div class="gallery-view">
+        <button class="gallery-arrow" id="previous-image" type="button" aria-label="Foto anterior">‹</button>
+        <img id="gallery-image" src="" alt="">
+        <button class="gallery-arrow" id="next-image" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="gallery-counter" id="gallery-counter"></div>
+      <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Fotos del producto"></div>
+    </dialog>
+  </body>
+</html>
